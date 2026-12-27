@@ -1,0 +1,33 @@
+{
+ "n": 5079,
+ "name": "Illustrated Fanzines Curator",
+ "function": "illustrated fanzines curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffb86c",
+ "layout": "page",
+ "port": 50790,
+ "defaults": [
+  40.0,
+  10.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  30.0,
+  5.0,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (fanzine issues)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M32 20 h56 v80 H32 Z M32 20 l-10 10 v70 h10 M44 44 h32 M44 60 h32 M44 76 h20\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M88 20 l14 14\" stroke=\"#ffb86c\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
